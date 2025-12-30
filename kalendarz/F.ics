@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for F class
+X-WR-CALNAME:PZŻ 2026 - F
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - F
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144832Z
+UID:20260622-F-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: F\nLocation: Gdańsk\, 
+ POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite
+ : www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.3532632
+ \, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

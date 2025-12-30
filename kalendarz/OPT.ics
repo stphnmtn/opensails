@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for OPT class
+X-WR-CALNAME:PZŻ 2026 - OPT
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Klubu Sportowego "Zatoka" Puck - OPT
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260501
+DTSTAMP:20251230T144824Z
+UID:20260427-OPT-Puck@pza.org.pl
+DESCRIPTION:Event: Puchar Klubu Sportowego "Zatoka" Puck\nClass: OPT\nLoca
+ tion: Puck\, POL\nCategory: Qualifying Event\nAge Groups: Jm\nWebsite: www
+ .psko.pl\nNotes: eliminacja do MŚ\, eliminacja do ME\n\nCoordinates: 54.7
+ 051683\, 18.3547216\nMaps: https://maps.google.com/?q=54.7051683\,18.35472
+ 16
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar YKP Gdynia - OPT
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260518
+DTSTAMP:20251230T144824Z
+UID:20260514-OPT-Gdynia@pza.org.pl
+DESCRIPTION:Event: Puchar YKP Gdynia\nClass: OPT\nLocation: Gdynia\, POL\n
+ Category: Qualifying Event\nAge Groups: Jm\nWebsite: www.psko.pl\nNotes: e
+ liminacja do MŚ\, eliminacja do ME\, eliminacja dp OOM\n\nCoordinates: 54
+ .5153185\, 18.5321396\nMaps: https://maps.google.com/?q=54.5153185\,18.532
+ 1396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:XII Memoriał Krzysztofa Zawalskiego - OPT
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260525
+DTSTAMP:20251230T144824Z
+UID:20260523-OPT-Gdańsk@pza.org.pl
+DESCRIPTION:Event: XII Memoriał Krzysztofa Zawalskiego\nClass: OPT\nLocat
+ ion: Gdańsk\, POL\nCategory: Qualifying Event\nAge Groups: Jm\, Mł\nWebs
+ ite: https://ncz.awf.gda.pl/x-memorial-krzysztofa-zawalskiego/\n\nCoordina
+ tes: 54.3532632\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\
+ ,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Dziwnowa - OPT
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260531
+DTSTAMP:20251230T144824Z
+UID:20260528-OPT-Dziwnów@pza.org.pl
+DESCRIPTION:Event: Puchar Dziwnowa\nClass: OPT\nLocation: Dziwnów\, POL\n
+ Category: Qualifying Event\nAge Groups: Jm\nWebsite: www.psko.pl\nNotes: e
+ liminacja do MŚ\, eliminacja do MP Sprint\, eliminacja do OOM
+LOCATION:Dziwnów\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - OPT
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260629
+DTSTAMP:20251230T144826Z
+UID:20260618-OPT-Tanger@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: OPT\nLocation: Tanger\, MAR
+ \nCategory: Main Event\nAge Groups: Jm\, Mł\nWebsite: https://www.optiwor
+ ld.org/\n\nCoordinates: 49.4464475\, 1.0764033\nMaps: https://maps.google.
+ com/?q=49.4464475\,1.0764033
+GEO:49.4464475;1.0764033
+LOCATION:Tanger\, MAR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - OPT
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144826Z
+UID:20260622-OPT-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: OPT\nLocation: Gdańsk\
+ , POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsi
+ te: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.35326
+ 32\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdynia Sailing Days - OPT
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144826Z
+UID:20260620-OPT-Gdynia@pza.org.pl
+DESCRIPTION:Event: Gdynia Sailing Days\nClass: OPT\nLocation: Gdynia\, POL
+ \nCategory: K\, G\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite: events.pya.o
+ rg.pl\, www.optiworld.org/\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: 
+ https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - OPT
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144826Z
+UID:20260724-OPT-Gdynia@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: OPT\nLocation: Gdynia\, POL\
+ nCategory: Qualifying Event\nAge Groups: Jm\, Mł\nWebsite: https://www.op
+ tiworld.org/\nNotes: W ramach GSD\n\nCoordinates: 54.5153185\, 18.5321396\
+ nMaps: https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski w Sprincie - OPT
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+DTSTAMP:20251230T144826Z
+UID:20260818-OPT-Dziwnów@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski w Sprincie\nClass: OPT\nLocation: Dz
+ iwnów\, POL\nCategory: Main Event\nAge Groups: Jm\nWebsite: www.psko.pl
+LOCATION:Dziwnów\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Finał Ogólnopolskiej Olimpiady Młodzieży\, cz. I - OPT
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260824
+DTSTAMP:20251230T144826Z
+UID:20260819-OPT-Dziwnów@pza.org.pl
+DESCRIPTION:Event: Finał Ogólnopolskiej Olimpiady Młodzieży\, cz. I\nC
+ lass: OPT\nLocation: Dziwnów\, POL\nCategory: Main Event\nAge Groups: Jm\
+ nNotes: Klasy do potwierdzenia
+LOCATION:Dziwnów\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski Młodzików - OPT
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260830
+DTSTAMP:20251230T144827Z
+UID:20260826-OPT-TBA@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski Młodzików\nClass: OPT\nLocation: T
+ BA\, POL\nCategory: Main Event\nAge Groups: Mł\nWebsite: www.psko.pl\nNot
+ es: Obowiązują eliminacje\n\nCoordinates: -25.5008986\, -49.3461508\nMap
+ s: https://maps.google.com/?q=-25.5008986\,-49.3461508
+GEO:-25.5008986;-49.3461508
+LOCATION:TBA\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Baltic Cup\, Międzynarodowe Mistrzostwa PSKO - OPT
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260921
+DTSTAMP:20251230T144827Z
+UID:20260918-OPT-Dziwnów@pza.org.pl
+DESCRIPTION:Event: Baltic Cup\, Międzynarodowe Mistrzostwa PSKO\nClass: O
+ PT\nLocation: Dziwnów\, POL\nCategory: Qualifying Event\nAge Groups: Jm\,
+  Mł\nWebsite: www.psko.pl
+LOCATION:Dziwnów\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

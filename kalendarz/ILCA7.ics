@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for ILCA7 cla
+ ss
+X-WR-CALNAME:PZŻ 2026 - ILCA7
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata U21 - ILCA7
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260125
+DTSTAMP:20251230T144819Z
+UID:20260117-ILCA7-Playa Blanca@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata U21\nClass: ILCA7\nLocation: Playa 
+ Blanca\, ESP\nCategory: Main Event\nAge Groups: M\nWebsite: https://www.la
+ serinternational.org/
+LOCATION:Playa Blanca\, ESP
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WS World Test Event - ILCA7
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260201
+DTSTAMP:20251230T144819Z
+UID:20260124-ILCA7-Fortaleza@pza.org.pl
+DESCRIPTION:Event: WS World Test Event\nClass: ILCA7\nLocation: Fortaleza\
+ , BRA\nCategory: Qualifying Event\nAge Groups: S\nWebsite: sailing.org
+LOCATION:Fortaleza\, BRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - ILCA7
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260523
+DTSTAMP:20251230T144819Z
+UID:20260516-ILCA7-Kasztela@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: ILCA7\nLocation: Kasztela\, 
+ CRO\nCategory: Main Event\nAge Groups: S\nWebsite: https://eurilca.org/
+LOCATION:Kasztela\, CRO
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. II - ILCA7
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260529
+DTSTAMP:20251230T144819Z
+UID:20260526-ILCA7-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. II\nClass
+ : ILCA7\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsi
+ te: events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Masters - ILCA7
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260620
+DTSTAMP:20251230T144819Z
+UID:20260611-ILCA7-Skiathos@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Masters\nClass: ILCA7\nLocation: Sk
+ iathos\, GRE\nCategory: Main Event\nAge Groups: Ma\nWebsite: https://www.l
+ aserinternational.org/
+LOCATION:Skiathos\, GRE
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - ILCA7
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144819Z
+UID:20260622-ILCA7-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: ILCA7\nLocation: Gdańs
+ k\, POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWeb
+ site: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.353
+ 2632\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - ILCA7
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20251230T144819Z
+UID:20260823-ILCA7-Dun Laoghaire@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: ILCA7\nLocation: Dun Laogha
+ ire\, IRL\nCategory: Main Event\nAge Groups: S\nWebsite: https://2026ilca7
+ men.ilca-worlds.org
+LOCATION:Dun Laoghaire\, IRL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. III (olimpijskie) - ILCA7
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260927
+DTSTAMP:20251230T144819Z
+UID:20260923-ILCA7-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. III (olimpijskie)\nClass: ILCA7\
+ nLocation: Puck\, POL\nCategory: Main Event\nAge Groups: S\, M\, J\, Jm\nW
+ ebsite: events.pya.org.pl\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: h
+ ttps://maps.google.com/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy U21 - ILCA7
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261019
+DTSTAMP:20251230T144819Z
+UID:20261009-ILCA7-Bodrum@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy U21\nClass: ILCA7\nLocation: Bodrum\
+ , TUR\nCategory: Main Event\nAge Groups: M\nWebsite: https://eurilca.org/\
+ n\nCoordinates: 37.0276907\, 27.3787643\nMaps: https://maps.google.com/?q=
+ 37.0276907\,27.3787643
+GEO:37.0276907;27.3787643
+LOCATION:Bodrum\, TUR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

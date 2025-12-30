@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for 49erFX cl
+ ass
+X-WR-CALNAME:PZŻ 2026 - 49erFX
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. III - 49erFX
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20251230T144832Z
+UID:20260529-49erFX-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. III\nClas
+ s: 49erFX\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWeb
+ site: events.pya.org.pl\nNotes: iQF\, 49er\, 49erFX\, 29er - 29.05-31.05\,
+  FINN\, 505\, FD\, N450 - 30.05-31.05
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Otwarte Mistrzostwa Polski 49er\, 49er FX - 49erFX
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260914
+DTSTAMP:20251230T144832Z
+UID:20260910-49erFX-Gdynia@pza.org.pl
+DESCRIPTION:Event: Otwarte Mistrzostwa Polski 49er\, 49er FX\nClass: 49erF
+ X\nLocation: Gdynia\, POL\nCategory: Main Event\nAge Groups: S\, M\, J\, J
+ m\nWebsite: events.pya.org.pl\n\nCoordinates: 54.5153185\, 18.5321396\nMap
+ s: https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

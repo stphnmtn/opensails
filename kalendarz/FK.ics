@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for FK class
+X-WR-CALNAME:PZŻ 2026 - FK
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - FK
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251221
+DTSTAMP:20251230T144745Z
+UID:20251212-FK-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: FK\
+ nLocation: Vilamoura\, POR\nCategory: Main Event\nAge Groups: J\nWebsite: 
+ www.sailing.org
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WS World Test Event - FK
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260201
+DTSTAMP:20251230T144746Z
+UID:20260124-FK-Fortaleza@pza.org.pl
+DESCRIPTION:Event: WS World Test Event\nClass: FK\nLocation: Fortaleza\, B
+ RA\nCategory: Qualifying Event\nAge Groups: S\nWebsite: sailing.org
+LOCATION:Fortaleza\, BRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - FK
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260518
+DTSTAMP:20251230T144749Z
+UID:20260509-FK-Viana do Castelo@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: FK\nLocation: Viana do Cast
+ elo\, POR\nCategory: Main Event\nAge Groups: S\nWebsite: https://www.kitec
+ lasses.org/\n\nCoordinates: 41.7057491\, -8.8437776\nMaps: https://maps.go
+ ogle.com/?q=41.7057491\,-8.8437776
+GEO:41.7057491;-8.8437776
+LOCATION:Viana do Castelo\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - FK
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260824
+DTSTAMP:20251230T144750Z
+UID:20260817-FK-Ilıca@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: FK\nLocation: Ilıca\, TUR\
+ nCategory: Main Event\nAge Groups: M\, J\nWebsite: www.kiteclasses.org\n\n
+ Coordinates: 38.3948506\, 27.0228616\nMaps: https://maps.google.com/?q=38.
+ 3948506\,27.0228616
+GEO:38.3948506;27.0228616
+LOCATION:Ilıca\, TUR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - FK
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260913
+DTSTAMP:20251230T144750Z
+UID:20260905-FK-Akyaka (Gokova)@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: FK\nLocation: Akyaka (Gokova
+ )\, TUR\nCategory: Main Event\nAge Groups: S\nWebsite: www.kiteclasses.org
+LOCATION:Akyaka (Gokova)\, TUR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy U21 - FK
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261005
+DTSTAMP:20251230T144751Z
+UID:20260928-FK-Torregrande@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy U21\nClass: FK\nLocation: Torregrand
+ e\, ITA\nCategory: Main Event\nAge Groups: M\, J\nWebsite: www.kiteclasses
+ .org
+LOCATION:Torregrande\, ITA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - FK
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20251230T144754Z
+UID:20261211-FK-TBA@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: FK\
+ nLocation: TBA\, TBA\nCategory: Main Event\nAge Groups: J\nWebsite: www.sa
+ iling.org\n\nCoordinates: 41.7989485\, 43.4463941\nMaps: https://maps.goog
+ le.com/?q=41.7989485\,43.4463941
+GEO:41.7989485;43.4463941
+LOCATION:TBA\, TBA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for EUR class
+X-WR-CALNAME:PZŻ 2026 - EUR
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - EUR
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260809
+DTSTAMP:20251230T144832Z
+UID:20260801-EUR-Biscarrosse@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: EUR\nLocation: Biscarrosse\,
+  FRA\nCategory: Main Event\nAge Groups: Ma\, J\nWebsite: https://www.europ
+ eclass.org/
+LOCATION:Biscarrosse\, FRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - EUR
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260813
+DTSTAMP:20251230T144832Z
+UID:20260802-EUR-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: EUR\nLocation: Gdańsk\, PO
+ L\nCategory: Main Event\nAge Groups: Ma\, S\, J\nWebsite: https://www.euro
+ peclass.org/\n\nCoordinates: 54.3532632\, 18.6485805\nMaps: https://maps.g
+ oogle.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - EUR
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261223
+DTSTAMP:20251230T144833Z
+UID:20261218-EUR-Palamos@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: EUR\nLocation: Palamos\, ESP
+ \nCategory: Main Event\nAge Groups: S\nWebsite: https://www.europeclass.or
+ g/
+LOCATION:Palamos\, ESP
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

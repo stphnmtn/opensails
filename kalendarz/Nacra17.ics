@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for Nacra17 c
+ lass
+X-WR-CALNAME:PZŻ 2026 - Nacra17
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - Nacra17
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260519
+DTSTAMP:20251230T144831Z
+UID:20260511-Nacra17-Quiberron@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: Nacra17\nLocation: Quiberro
+ n\, FRA\nCategory: Main Event\nAge Groups: S\nWebsite: https://49er.org/ev
+ ents/2026-world-championship/
+LOCATION:Quiberron\, FRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

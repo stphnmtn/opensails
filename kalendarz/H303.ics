@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for H303 clas
+ s
+X-WR-CALNAME:PZŻ 2026 - H303
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - H303
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260927
+DTSTAMP:20251230T144835Z
+UID:20260919-H303-Barcelona@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: H303\nLocation: Barcelona\,
+  ESP\nCategory: Main Event\nAge Groups: J\, Jm\nWebsite: www.hansaregional
+ s.org/european
+LOCATION:Barcelona\, ESP
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

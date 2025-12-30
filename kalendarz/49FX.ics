@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for 49FX clas
+ s
+X-WR-CALNAME:PZŻ 2026 - 49FX
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - 49FX
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260519
+DTSTAMP:20251230T144831Z
+UID:20260511-49FX-Quiberron@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: 49FX\nLocation: Quiberron\,
+  FRA\nCategory: Main Event\nAge Groups: S\nWebsite: https://49er.org/event
+ s/2026-world-championship/
+LOCATION:Quiberron\, FRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdynia Sailing Days - 49FX
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144831Z
+UID:20260620-49FX-Gdynia@pza.org.pl
+DESCRIPTION:Event: Gdynia Sailing Days\nClass: 49FX\nLocation: Gdynia\, PO
+ L\nCategory: K\, G\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite: events.pya.
+ org.pl\, www.optiworld.org/\n\nCoordinates: 54.5153185\, 18.5321396\nMaps:
+  https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - 49FX
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260713
+DTSTAMP:20251230T144831Z
+UID:20260707-49FX-Eckenforde@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: 49FX\nLocation: Eckenforde\,
+  GER\nCategory: Main Event\nAge Groups: S\nWebsite: 49er.org
+LOCATION:Eckenforde\, GER
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - 49FX
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260727
+DTSTAMP:20251230T144831Z
+UID:20260719-49FX-Medemblik@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: 49FX\nLocation: Medemblik\,
+  NED\nCategory: Main Event\nAge Groups: M\nWebsite: 49er.org
+LOCATION:Medemblik\, NED
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

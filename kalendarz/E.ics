@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for E class
+X-WR-CALNAME:PZŻ 2026 - E
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. I - E
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260526
+DTSTAMP:20251230T144831Z
+UID:20260523-E-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. I\nClass:
+  E\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsite: e
+ vents.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - E
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144831Z
+UID:20260622-E-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: E\nLocation: Gdańsk\, 
+ POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite
+ : www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.3532632
+ \, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdynia Sailing Days - E
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144831Z
+UID:20260620-E-Gdynia@pza.org.pl
+DESCRIPTION:Event: Gdynia Sailing Days\nClass: E\nLocation: Gdynia\, POL\n
+ Category: K\, G\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite: events.pya.org
+ .pl\, www.optiworld.org/\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: ht
+ tps://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. I - E
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20251230T144831Z
+UID:20260828-E-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. I\nClass: E\nLocation: Puck\, PO
+ L\nCategory: Main Event\nWebsite: events.pya.org.pl\n\nCoordinates: 54.705
+ 1683\, 18.3547216\nMaps: https://maps.google.com/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

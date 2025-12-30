@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for ILCA4 cla
+ ss
+X-WR-CALNAME:PZŻ 2026 - ILCA4
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - ILCA4
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260419
+DTSTAMP:20251230T144824Z
+UID:20260411-ILCA4-Murcia@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: ILCA4\nLocation: Murcia\, ES
+ P\nCategory: Main Event\nAge Groups: Jm\nWebsite: https://eurilca.org/
+LOCATION:Murcia\, ESP
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. II - ILCA4
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260529
+DTSTAMP:20251230T144824Z
+UID:20260526-ILCA4-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. II\nClass
+ : ILCA4\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsi
+ te: events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - ILCA4
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144824Z
+UID:20260622-ILCA4-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: ILCA4\nLocation: Gdańs
+ k\, POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWeb
+ site: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.353
+ 2632\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - ILCA4
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260810
+DTSTAMP:20251230T144824Z
+UID:20260801-ILCA4-Aarhus@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: ILCA4\nLocation: Aarhus\, D
+ EN\nCategory: Main Event\nAge Groups: Jm\nWebsite: https://www.laserintern
+ ational.org/\n\nCoordinates: 56.1589632\, 10.1915221\nMaps: https://maps.g
+ oogle.com/?q=56.1589632\,10.1915221
+GEO:56.1589632;10.1915221
+LOCATION:Aarhus\, DEN
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Finał Ogólnopolskiej Olimpiady Młodzieży\, cz. II - ILCA4
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260829
+DTSTAMP:20251230T144824Z
+UID:20260824-ILCA4-Dziwnów@pza.org.pl
+DESCRIPTION:Event: Finał Ogólnopolskiej Olimpiady Młodzieży\, cz. II\n
+ Class: ILCA4\nLocation: Dziwnów\, POL\nCategory: Main Event\nAge Groups: 
+ Jm\nNotes: Klasy do potwierdzenia
+LOCATION:Dziwnów\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for T293 clas
+ s
+X-WR-CALNAME:PZŻ 2026 - T293
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. I - T293
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260526
+DTSTAMP:20251230T144831Z
+UID:20260523-T293-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. I\nClass:
+  T293\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsite
+ : events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

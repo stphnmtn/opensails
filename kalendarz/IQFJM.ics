@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for IQFJM cla
+ ss
+X-WR-CALNAME:PZŻ 2026 - IQFJM
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - IQFJM
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260711
+DTSTAMP:20251230T144832Z
+UID:20260703-IQFJM-Girona@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: IQFJM\nLocation: Girona\, E
+ SP\nCategory: Main Event\nAge Groups: J\, Jm\, Mł\nWebsite: https://www.i
+ qfoilclassofficial.org/\nNotes: IQFJ: eliminacja do ME
+LOCATION:Girona\, ESP
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - IQFJM
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261101
+DTSTAMP:20251230T144832Z
+UID:20261024-IQFJM-Varkiza@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: IQFJM\nLocation: Varkiza\, G
+ RE\nCategory: Main Event\nAge Groups: J\, Jm\, Mł\nWebsite: https://www.i
+ qfoilclassofficial.org/
+LOCATION:Varkiza\, GRE
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

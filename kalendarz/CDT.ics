@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for CDT class
+X-WR-CALNAME:PZŻ 2026 - CDT
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. I - CDT
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260526
+DTSTAMP:20251230T144831Z
+UID:20260523-CDT-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. I\nClass:
+  CDT\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsite:
+  events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - CDT
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260808
+DTSTAMP:20251230T144831Z
+UID:20260730-CDT-Torbole@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: CDT\nLocation: Torbole\, IT
+ A\nCategory: Main Event\nAge Groups: Jm\nWebsite: https://cadetclass.org/
+LOCATION:Torbole\, ITA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

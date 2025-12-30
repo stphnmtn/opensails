@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for N15 class
+X-WR-CALNAME:PZŻ 2026 - N15
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - N15
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251221
+DTSTAMP:20251230T144819Z
+UID:20251212-N15-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: N15
+ \nLocation: Vilamoura\, POR\nCategory: Main Event\nAge Groups: J\nWebsite:
+  www.sailing.org
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdynia Sailing Days - N15
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144819Z
+UID:20260620-N15-Gdynia@pza.org.pl
+DESCRIPTION:Event: Gdynia Sailing Days\nClass: N15\nLocation: Gdynia\, POL
+ \nCategory: K\, G\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite: events.pya.o
+ rg.pl\, www.optiworld.org/\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: 
+ https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - N15
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20251230T144819Z
+UID:20261211-N15-TBA@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: N15
+ \nLocation: TBA\, TBA\nCategory: Main Event\nAge Groups: J\nWebsite: www.s
+ ailing.org\n\nCoordinates: 41.7989485\, 43.4463941\nMaps: https://maps.goo
+ gle.com/?q=41.7989485\,43.4463941
+GEO:41.7989485;43.4463941
+LOCATION:TBA\, TBA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

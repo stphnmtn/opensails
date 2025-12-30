@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for MOTH clas
+ s
+X-WR-CALNAME:PZŻ 2026 - MOTH
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. I - MOTH
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20251230T144833Z
+UID:20260828-MOTH-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. I\nClass: MOTH\nLocation: Puck\,
+  POL\nCategory: Main Event\nWebsite: events.pya.org.pl\n\nCoordinates: 54.
+ 7051683\, 18.3547216\nMaps: https://maps.google.com/?q=54.7051683\,18.3547
+ 216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

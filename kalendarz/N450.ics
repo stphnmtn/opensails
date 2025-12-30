@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for N450 clas
+ s
+X-WR-CALNAME:PZŻ 2026 - N450
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. III - N450
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20251230T144832Z
+UID:20260529-N450-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. III\nClas
+ s: N450\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsi
+ te: events.pya.org.pl\nNotes: iQF\, 49er\, 49erFX\, 29er - 29.05-31.05\, F
+ INN\, 505\, FD\, N450 - 30.05-31.05
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - N450
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144832Z
+UID:20260622-N450-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: N450\nLocation: Gdańsk
+ \, POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWebs
+ ite: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.3532
+ 632\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdynia Sailing Days - N450
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144832Z
+UID:20260620-N450-Gdynia@pza.org.pl
+DESCRIPTION:Event: Gdynia Sailing Days\nClass: N450\nLocation: Gdynia\, PO
+ L\nCategory: K\, G\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite: events.pya.
+ org.pl\, www.optiworld.org/\n\nCoordinates: 54.5153185\, 18.5321396\nMaps:
+  https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. II - N450
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260921
+DTSTAMP:20251230T144832Z
+UID:20260918-N450-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. II\nClass: N450\nLocation: Puck\
+ , POL\nCategory: Main Event\nAge Groups: S\, M\, J\, Jm\nWebsite: events.p
+ ya.org.pl\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: https://maps.goog
+ le.com/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for iQF class
+X-WR-CALNAME:PZŻ 2026 - iQF
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. III - iQF
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20251230T144831Z
+UID:20260529-iQF-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. III\nClas
+ s: iQF\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsit
+ e: events.pya.org.pl\nNotes: iQF\, 49er\, 49erFX\, 29er - 29.05-31.05\, FI
+ NN\, 505\, FD\, N450 - 30.05-31.05
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski kl. iQF - iQF
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260810
+DTSTAMP:20251230T144832Z
+UID:20260805-iQF-Mechelinki@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski kl. iQF\nClass: iQF\nLocation: Meche
+ linki\, POL\nCategory: Main Event\nWebsite: events.pya.org.pl
+LOCATION:Mechelinki\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

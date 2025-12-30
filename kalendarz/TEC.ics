@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for TEC class
+X-WR-CALNAME:PZŻ 2026 - TEC
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Youth Olympic Games - TEC
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261114
+DTSTAMP:20251230T144836Z
+UID:20261031-TEC-Dakar@pza.org.pl
+DESCRIPTION:Event: Youth Olympic Games\nClass: TEC\nLocation: Dakar\, SEN\
+ nCategory: Main Event\nAge Groups: Mł\nWebsite: www.sailing.org\n\nCoordi
+ nates: 52.3723071\, 9.7350744\nMaps: https://maps.google.com/?q=52.3723071
+ \,9.7350744
+GEO:52.3723071;9.7350744
+LOCATION:Dakar\, SEN
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

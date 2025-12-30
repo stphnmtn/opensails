@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for AOC class
+X-WR-CALNAME:PZŻ 2026 - AOC
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Kieler Woche - AOC
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260629
+DTSTAMP:20251230T144832Z
+UID:20260620-AOC-Kilonia@pza.org.pl
+DESCRIPTION:Event: Kieler Woche\nClass: AOC\nLocation: Kilonia\, GER\nCate
+ gory: Qualifying Event\nAge Groups: S\, M\, J\nWebsite: www.kieler-woche.d
+ e
+LOCATION:Kilonia\, GER
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

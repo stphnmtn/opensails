@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for IQF class
+X-WR-CALNAME:PZŻ 2026 - IQF
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:WS World Test Event - IQF
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260201
+DTSTAMP:20251230T144819Z
+UID:20260124-IQF-Fortaleza@pza.org.pl
+DESCRIPTION:Event: WS World Test Event\nClass: IQF\nLocation: Fortaleza\, 
+ BRA\nCategory: Qualifying Event\nAge Groups: S\nWebsite: sailing.org
+LOCATION:Fortaleza\, BRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - IQF
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260523
+DTSTAMP:20251230T144820Z
+UID:20260516-IQF-Portimao@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: IQF\nLocation: Portimao\, PO
+ R\nCategory: Main Event\nAge Groups: S\nWebsite: https://www.iqfoilclassof
+ ficial.org/all-info-portimao-26
+LOCATION:Portimao\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - IQF
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260913
+DTSTAMP:20251230T144821Z
+UID:20260904-IQF-Weymouth@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: IQF\nLocation: Weymouth\, G
+ BR\nCategory: Main Event\nAge Groups: S\nWebsite: https://www.iqfoilclasso
+ fficial.org/
+LOCATION:Weymouth\, GBR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata U23 - IQF
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20261004
+DTSTAMP:20251230T144821Z
+UID:20260926-IQF-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata U23\nClass: IQF\nLocation: Puck\, P
+ OL\nCategory: Main Event\nAge Groups: M\nWebsite: https://www.iqfoilclasso
+ fficial.org/\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: https://maps.g
+ oogle.com/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

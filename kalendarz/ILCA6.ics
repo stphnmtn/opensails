@@ -1,0 +1,248 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for ILCA6 cla
+ ss
+X-WR-CALNAME:PZŻ 2026 - ILCA6
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - ILCA6
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251221
+DTSTAMP:20251230T144755Z
+UID:20251212-ILCA6-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: ILC
+ A6\nLocation: Vilamoura\, POR\nCategory: Main Event\nAge Groups: J\nWebsit
+ e: www.sailing.org
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata U21 - ILCA6
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260125
+DTSTAMP:20251230T144756Z
+UID:20260117-ILCA6-Playa Blanca@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata U21\nClass: ILCA6\nLocation: Playa 
+ Blanca\, ESP\nCategory: Main Event\nAge Groups: M\nWebsite: https://www.la
+ serinternational.org/
+LOCATION:Playa Blanca\, ESP
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WS World Test Event - ILCA6
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260201
+DTSTAMP:20251230T144756Z
+UID:20260124-ILCA6-Fortaleza@pza.org.pl
+DESCRIPTION:Event: WS World Test Event\nClass: ILCA6\nLocation: Fortaleza\
+ , BRA\nCategory: Qualifying Event\nAge Groups: S\nWebsite: sailing.org
+LOCATION:Fortaleza\, BRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - ILCA6
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260523
+DTSTAMP:20251230T144757Z
+UID:20260516-ILCA6-Kasztela@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: ILCA6\nLocation: Kasztela\, 
+ CRO\nCategory: Main Event\nAge Groups: S\nWebsite: https://eurilca.org/
+LOCATION:Kasztela\, CRO
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. II - ILCA6
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260529
+DTSTAMP:20251230T144759Z
+UID:20260526-ILCA6-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. II\nClass
+ : ILCA6\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsi
+ te: events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Masters - ILCA6
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260611
+DTSTAMP:20251230T144759Z
+UID:20260602-ILCA6-Skiathos@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Masters\nClass: ILCA6\nLocation: Sk
+ iathos\, GRE\nCategory: Main Event\nAge Groups: Ma\nWebsite: https://www.l
+ aserinternational.org/
+LOCATION:Skiathos\, GRE
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Prezydenta Miasta Gdyni - ILCA6
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260608
+DTSTAMP:20251230T144801Z
+UID:20260605-ILCA6-Gdynia@pza.org.pl
+DESCRIPTION:Event: Puchar Prezydenta Miasta Gdyni\nClass: ILCA6\nLocation:
+  Gdynia\, POL\nCategory: Qualifying Event\nAge Groups: J\, Jm\nWebsite: yk
+ p.gdynia.pl\nNotes: 29ER: eliminacja do MEJ (U19 i U17)\, 420: 3 eliminacj
+ a MEJ i MŚJ (U19 i U17)\, 420: 2 eliminacja do MMŚ WS\, 29er: eliminacja
+  do MP Sprint\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: https://maps.
+ google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - ILCA6
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144803Z
+UID:20260622-ILCA6-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: ILCA6\nLocation: Gdańs
+ k\, POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWeb
+ site: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.353
+ 2632\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - ILCA6
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260718
+DTSTAMP:20251230T144805Z
+UID:20260709-ILCA6-Saloniki@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: ILCA6\nLocation: Saloniki\, 
+ GRE\nCategory: Main Event\nAge Groups: J\, Jm\nWebsite: https://eurilca.or
+ g/
+LOCATION:Saloniki\, GRE
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata U19 - ILCA6
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260820
+DTSTAMP:20251230T144808Z
+UID:20260811-ILCA6-Aarhus@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata U19\nClass: ILCA6\nLocation: Aarhus
+ \, DEN\nCategory: Main Event\nAge Groups: J\nWebsite: https://www.laserint
+ ernational.org/\n\nCoordinates: 56.1589632\, 10.1915221\nMaps: https://map
+ s.google.com/?q=56.1589632\,10.1915221
+GEO:56.1589632;10.1915221
+LOCATION:Aarhus\, DEN
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. I - ILCA6
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20251230T144810Z
+UID:20260828-ILCA6-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. I\nClass: ILCA6\nLocation: Puck\
+ , POL\nCategory: Main Event\nWebsite: events.pya.org.pl\n\nCoordinates: 54
+ .7051683\, 18.3547216\nMaps: https://maps.google.com/?q=54.7051683\,18.354
+ 7216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - ILCA6
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260913
+DTSTAMP:20251230T144810Z
+UID:20260905-ILCA6-Dun Laoghaire@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: ILCA6\nLocation: Dun Laogha
+ ire\, IRL\nCategory: Main Event\nAge Groups: S\nWebsite: https://2026ilca6
+ women.ilca-worlds.org
+LOCATION:Dun Laoghaire\, IRL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. II - ILCA6
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260921
+DTSTAMP:20251230T144810Z
+UID:20260918-ILCA6-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. II\nClass: ILCA6\nLocation: Puck
+ \, POL\nCategory: Main Event\nAge Groups: S\, M\, J\, Jm\nWebsite: events.
+ pya.org.pl\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: https://maps.goo
+ gle.com/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. III (olimpijskie) - ILCA6
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260927
+DTSTAMP:20251230T144810Z
+UID:20260923-ILCA6-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. III (olimpijskie)\nClass: ILCA6\
+ nLocation: Puck\, POL\nCategory: Main Event\nAge Groups: S\, M\, J\, Jm\nW
+ ebsite: events.pya.org.pl\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: h
+ ttps://maps.google.com/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Mężczyzn - ILCA6
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20261003
+DTSTAMP:20251230T144810Z
+UID:20260925-ILCA6-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Mężczyzn\nClass: ILCA6\nLocation:
+  Vilamoura\, POR\nCategory: Main Event\nAge Groups: S\nWebsite: https://ww
+ w.laserinternational.org/
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy U21 - ILCA6
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261019
+DTSTAMP:20251230T144812Z
+UID:20261009-ILCA6-Bodrum@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy U21\nClass: ILCA6\nLocation: Bodrum\
+ , TUR\nCategory: Main Event\nAge Groups: M\nWebsite: https://eurilca.org/\
+ n\nCoordinates: 37.0276907\, 27.3787643\nMaps: https://maps.google.com/?q=
+ 37.0276907\,27.3787643
+GEO:37.0276907;27.3787643
+LOCATION:Bodrum\, TUR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - ILCA6
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20251230T144812Z
+UID:20261211-ILCA6-TBA@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: ILC
+ A6\nLocation: TBA\, TBA\nCategory: Main Event\nAge Groups: J\nWebsite: www
+ .sailing.org\n\nCoordinates: 41.7989485\, 43.4463941\nMaps: https://maps.g
+ oogle.com/?q=41.7989485\,43.4463941
+GEO:41.7989485;43.4463941
+LOCATION:TBA\, TBA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

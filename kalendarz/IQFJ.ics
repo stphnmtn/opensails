@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for IQFJ clas
+ s
+X-WR-CALNAME:PZŻ 2026 - IQFJ
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - IQFJ
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251221
+DTSTAMP:20251230T144754Z
+UID:20251212-IQFJ-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: IQF
+ J\nLocation: Vilamoura\, POR\nCategory: Main Event\nAge Groups: J\nWebsite
+ : www.sailing.org
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - IQFJ
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260711
+DTSTAMP:20251230T144754Z
+UID:20260703-IQFJ-Girona@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: IQFJ\nLocation: Girona\, ES
+ P\nCategory: Main Event\nAge Groups: J\, Jm\, Mł\nWebsite: https://www.iq
+ foilclassofficial.org/\nNotes: IQFJ: eliminacja do ME
+LOCATION:Girona\, ESP
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - IQFJ
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261101
+DTSTAMP:20251230T144755Z
+UID:20261024-IQFJ-Varkiza@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: IQFJ\nLocation: Varkiza\, GR
+ E\nCategory: Main Event\nAge Groups: J\, Jm\, Mł\nWebsite: https://www.iq
+ foilclassofficial.org/
+LOCATION:Varkiza\, GRE
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - IQFJ
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20251230T144755Z
+UID:20261211-IQFJ-TBA@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: IQF
+ J\nLocation: TBA\, TBA\nCategory: Main Event\nAge Groups: J\nWebsite: www.
+ sailing.org\n\nCoordinates: 41.7989485\, 43.4463941\nMaps: https://maps.go
+ ogle.com/?q=41.7989485\,43.4463941
+GEO:41.7989485;43.4463941
+LOCATION:TBA\, TBA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

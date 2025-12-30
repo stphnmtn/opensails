@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for OSF class
+X-WR-CALNAME:PZŻ 2026 - OSF
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. I - OSF
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260526
+DTSTAMP:20251230T144831Z
+UID:20260523-OSF-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. I\nClass:
+  OSF\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsite:
+  events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - OSF
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144831Z
+UID:20260622-OSF-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: OSF\nLocation: Gdańsk\
+ , POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsi
+ te: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.35326
+ 32\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdynia Sailing Days - OSF
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144831Z
+UID:20260620-OSF-Gdynia@pza.org.pl
+DESCRIPTION:Event: Gdynia Sailing Days\nClass: OSF\nLocation: Gdynia\, POL
+ \nCategory: K\, G\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite: events.pya.o
+ rg.pl\, www.optiworld.org/\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: 
+ https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski w Sprincie kl. 420\, 29er\, OSF - OSF
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260828
+DTSTAMP:20251230T144831Z
+UID:20260826-OSF-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski w Sprincie kl. 420\, 29er\, OSF\nCla
+ ss: OSF\nLocation: Puck\, POL\nCategory: Main Event\nWebsite: events.pya.o
+ rg.pl\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: https://maps.google.c
+ om/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. I - OSF
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20251230T144831Z
+UID:20260828-OSF-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. I\nClass: OSF\nLocation: Puck\, 
+ POL\nCategory: Main Event\nWebsite: events.pya.org.pl\n\nCoordinates: 54.7
+ 051683\, 18.3547216\nMaps: https://maps.google.com/?q=54.7051683\,18.35472
+ 16
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

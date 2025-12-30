@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for 470 class
+X-WR-CALNAME:PZŻ 2026 - 470
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - 470
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260315
+DTSTAMP:20251230T144821Z
+UID:20260306-470-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: 470\nLocation: Vilamoura\, P
+ OR\nCategory: Main Event\nAge Groups: S\nWebsite: https://470.org/
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. II - 470
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260529
+DTSTAMP:20251230T144821Z
+UID:20260526-470-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. II\nClass
+ : 470\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsite
+ : events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Prezydenta Miasta Gdyni - 470
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260608
+DTSTAMP:20251230T144821Z
+UID:20260605-470-Gdynia@pza.org.pl
+DESCRIPTION:Event: Puchar Prezydenta Miasta Gdyni\nClass: 470\nLocation: G
+ dynia\, POL\nCategory: Qualifying Event\nAge Groups: J\, Jm\nWebsite: ykp.
+ gdynia.pl\nNotes: 29ER: eliminacja do MEJ (U19 i U17)\, 420: 3 eliminacja 
+ MEJ i MŚJ (U19 i U17)\, 420: 2 eliminacja do MMŚ WS\, 29er: eliminacja d
+ o MP Sprint\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: https://maps.go
+ ogle.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gdynia Sailing Days - 470
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260801
+DTSTAMP:20251230T144821Z
+UID:20260620-470-Gdynia@pza.org.pl
+DESCRIPTION:Event: Gdynia Sailing Days\nClass: 470\nLocation: Gdynia\, POL
+ \nCategory: K\, G\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsite: events.pya.o
+ rg.pl\, www.optiworld.org/\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: 
+ https://maps.google.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - 470
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260709
+DTSTAMP:20251230T144823Z
+UID:20260701-470-Tallinn@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: 470\nLocation: Tallinn\, ES
+ T\nCategory: Main Event\nAge Groups: M\, J\nWebsite: https://www.470.org\n
+ \nCoordinates: 50.6130975\, 4.3241344\nMaps: https://maps.google.com/?q=50
+ .6130975\,4.3241344
+GEO:50.6130975;4.3241344
+LOCATION:Tallinn\, EST
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - 470
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260728
+DTSTAMP:20251230T144823Z
+UID:20260720-470-Nida@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: 470\nLocation: Nida\, LTU\nC
+ ategory: Main Event\nAge Groups: M\, J\, Jm\nWebsite: https://www.470.org
+LOCATION:Nida\, LTU
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - 470
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260818
+DTSTAMP:20251230T144823Z
+UID:20260810-470-Enoshima@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: 470\nLocation: Enoshima\, J
+ PN\nCategory: Main Event\nAge Groups: S\nWebsite: https://470.org/
+LOCATION:Enoshima\, JPN
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. III (olimpijskie) - 470
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260927
+DTSTAMP:20251230T144823Z
+UID:20260923-470-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. III (olimpijskie)\nClass: 470\nL
+ ocation: Puck\, POL\nCategory: Main Event\nAge Groups: S\, M\, J\, Jm\nWeb
+ site: events.pya.org.pl\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: htt
+ ps://maps.google.com/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

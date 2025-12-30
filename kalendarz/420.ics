@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for 420 class
+X-WR-CALNAME:PZŻ 2026 - 420
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - 420
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251221
+DTSTAMP:20251230T144812Z
+UID:20251212-420-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: 420
+ \nLocation: Vilamoura\, POR\nCategory: Main Event\nAge Groups: J\nWebsite:
+  www.sailing.org
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Regaty Eliminacyjne do MEJ - 420
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260427
+DTSTAMP:20251230T144812Z
+UID:20260424-420-Charzykowy@pza.org.pl
+DESCRIPTION:Event: Regaty Eliminacyjne do MEJ\nClass: 420\nLocation: Charz
+ ykowy\, POL\nCategory: Qualifying Event\nAge Groups: J\, Jm\nWebsite: www.
+ chkz.pl
+LOCATION:Charzykowy\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. II - 420
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260529
+DTSTAMP:20251230T144812Z
+UID:20260526-420-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. II\nClass
+ : 420\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsite
+ : events.pya.org.pl
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Prezydenta Miasta Gdyni - 420
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260608
+DTSTAMP:20251230T144812Z
+UID:20260605-420-Gdynia@pza.org.pl
+DESCRIPTION:Event: Puchar Prezydenta Miasta Gdyni\nClass: 420\nLocation: G
+ dynia\, POL\nCategory: Qualifying Event\nAge Groups: J\, Jm\nWebsite: ykp.
+ gdynia.pl\nNotes: 29ER: eliminacja do MEJ (U19 i U17)\, 420: 3 eliminacja 
+ MEJ i MŚJ (U19 i U17)\, 420: 2 eliminacja do MMŚ WS\, 29er: eliminacja d
+ o MP Sprint\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: https://maps.go
+ ogle.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kieler Woche - 420
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260629
+DTSTAMP:20251230T144813Z
+UID:20260620-420-Kilonia@pza.org.pl
+DESCRIPTION:Event: Kieler Woche\nClass: 420\nLocation: Kilonia\, GER\nCate
+ gory: Qualifying Event\nAge Groups: S\, M\, J\nWebsite: www.kieler-woche.d
+ e
+LOCATION:Kilonia\, GER
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - 420
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144813Z
+UID:20260622-420-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: 420\nLocation: Gdańsk\
+ , POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWebsi
+ te: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.35326
+ 32\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - 420
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260712
+DTSTAMP:20251230T144814Z
+UID:20260703-420-Biscarrosse@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: 420\nLocation: Biscarrosse\
+ , FRA\nCategory: Main Event\nAge Groups: J\, Jm\nWebsite: https://420saili
+ ng.org/
+LOCATION:Biscarrosse\, FRA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - 420
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260728
+DTSTAMP:20251230T144817Z
+UID:20260720-420-Nida@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: 420\nLocation: Nida\, LTU\nC
+ ategory: Main Event\nAge Groups: M\, J\, Jm\nWebsite: https://www.470.org
+LOCATION:Nida\, LTU
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Finał Ogólnopolskiej Olimpiady Młodzieży\, cz. I - 420
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260824
+DTSTAMP:20251230T144817Z
+UID:20260819-420-Dziwnów@pza.org.pl
+DESCRIPTION:Event: Finał Ogólnopolskiej Olimpiady Młodzieży\, cz. I\nC
+ lass: 420\nLocation: Dziwnów\, POL\nCategory: Main Event\nAge Groups: Jm\
+ nNotes: Klasy do potwierdzenia
+LOCATION:Dziwnów\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski w Sprincie kl. 420\, 29er\, OSF - 420
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260828
+DTSTAMP:20251230T144817Z
+UID:20260826-420-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski w Sprincie kl. 420\, 29er\, OSF\nCla
+ ss: 420\nLocation: Puck\, POL\nCategory: Main Event\nWebsite: events.pya.o
+ rg.pl\n\nCoordinates: 54.7051683\, 18.3547216\nMaps: https://maps.google.c
+ om/?q=54.7051683\,18.3547216
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. I - 420
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20251230T144817Z
+UID:20260828-420-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. I\nClass: 420\nLocation: Puck\, 
+ POL\nCategory: Main Event\nWebsite: events.pya.org.pl\n\nCoordinates: 54.7
+ 051683\, 18.3547216\nMaps: https://maps.google.com/?q=54.7051683\,18.35472
+ 16
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Finał Pucharu Polski - 420
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261005
+DTSTAMP:20251230T144818Z
+UID:20261002-420-Mrągowo@pza.org.pl
+DESCRIPTION:Event: Finał Pucharu Polski\nClass: 420\nLocation: Mrągowo\,
+  POL\nCategory: Qualifying Event\nAge Groups: J\, Jm
+LOCATION:Mrągowo\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - 420
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20251230T144818Z
+UID:20261211-420-TBA@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: 420
+ \nLocation: TBA\, TBA\nCategory: Main Event\nAge Groups: J\nWebsite: www.s
+ ailing.org\n\nCoordinates: 41.7989485\, 43.4463941\nMaps: https://maps.goo
+ gle.com/?q=41.7989485\,43.4463941
+GEO:41.7989485;43.4463941
+LOCATION:TBA\, TBA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

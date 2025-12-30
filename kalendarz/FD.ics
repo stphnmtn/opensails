@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for FD class
+X-WR-CALNAME:PZŻ 2026 - FD
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Puchar Polskiego Związku Żeglarskiego\, cz. III - FD
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20251230T144832Z
+UID:20260529-FD-Krynica Morska@pza.org.pl
+DESCRIPTION:Event: Puchar Polskiego Związku Żeglarskiego\, cz. III\nClas
+ s: FD\nLocation: Krynica Morska\, POL\nCategory: Qualifying Event\nWebsite
+ : events.pya.org.pl\nNotes: iQF\, 49er\, 49erFX\, 29er - 29.05-31.05\, FIN
+ N\, 505\, FD\, N450 - 30.05-31.05
+LOCATION:Krynica Morska\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Polski cz. I - FD
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20251230T144832Z
+UID:20260828-FD-Puck@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Polski cz. I\nClass: FD\nLocation: Puck\, P
+ OL\nCategory: Main Event\nWebsite: events.pya.org.pl\n\nCoordinates: 54.70
+ 51683\, 18.3547216\nMaps: https://maps.google.com/?q=54.7051683\,18.354721
+ 6
+GEO:54.7051683;18.3547216
+LOCATION:Puck\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

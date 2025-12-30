@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PZŻ Sailing Calendar//opensails.org//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Polish Sailing Association (PZŻ) 2026 calendar for 29ER clas
+ s
+X-WR-CALNAME:PZŻ 2026 - 29ER
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - 29ER
+DTSTART;VALUE=DATE:20251212
+DTEND;VALUE=DATE:20251221
+DTSTAMP:20251230T144818Z
+UID:20251212-29ER-Vilamoura@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: 29E
+ R\nLocation: Vilamoura\, POR\nCategory: Main Event\nAge Groups: J\nWebsite
+ : www.sailing.org
+LOCATION:Vilamoura\, POR
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puchar Prezydenta Miasta Gdyni - 29ER
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260608
+DTSTAMP:20251230T144818Z
+UID:20260605-29ER-Gdynia@pza.org.pl
+DESCRIPTION:Event: Puchar Prezydenta Miasta Gdyni\nClass: 29ER\nLocation: 
+ Gdynia\, POL\nCategory: Qualifying Event\nAge Groups: J\, Jm\nWebsite: ykp
+ .gdynia.pl\nNotes: 29ER: eliminacja do MEJ (U19 i U17)\, 420: 3 eliminacja
+  MEJ i MŚJ (U19 i U17)\, 420: 2 eliminacja do MMŚ WS\, 29er: eliminacja 
+ do MP Sprint\n\nCoordinates: 54.5153185\, 18.5321396\nMaps: https://maps.g
+ oogle.com/?q=54.5153185\,18.5321396
+GEO:54.5153185;18.5321396
+LOCATION:Gdynia\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kieler Woche - 29ER
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260629
+DTSTAMP:20251230T144818Z
+UID:20260620-29ER-Kilonia@pza.org.pl
+DESCRIPTION:Event: Kieler Woche\nClass: 29ER\nLocation: Kilonia\, GER\nCat
+ egory: Qualifying Event\nAge Groups: S\, M\, J\nWebsite: www.kieler-woche.
+ de
+LOCATION:Kilonia\, GER
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Energa Nord Cup Gdańsk - 29ER
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20251230T144818Z
+UID:20260622-29ER-Gdańsk@pza.org.pl
+DESCRIPTION:Event: Energa Nord Cup Gdańsk\nClass: 29ER\nLocation: Gdańsk
+ \, POL\nCategory: Qualifying Event\nAge Groups: S\, M\, J\, Jm\, Mł\nWebs
+ ite: www.nordcup.pl\nNotes: OPT: eliminacja do OOM\n\nCoordinates: 54.3532
+ 632\, 18.6485805\nMaps: https://maps.google.com/?q=54.3532632\,18.6485805
+GEO:54.3532632;18.6485805
+LOCATION:Gdańsk\, POL
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata - 29ER
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260710
+DTSTAMP:20251230T144818Z
+UID:20260702-29ER-Kilonia@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata\nClass: 29ER\nLocation: Kilonia\, G
+ ER\nCategory: Main Event\nAge Groups: S\, J\, Jm\nWebsite: https://www.29e
+ r.org/
+LOCATION:Kilonia\, GER
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Europy - 29ER
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260809
+DTSTAMP:20251230T144819Z
+UID:20260801-29ER-Lipno@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Europy\nClass: 29ER\nLocation: Lipno\, CZE\
+ nCategory: Main Event\nAge Groups: S\, J\, Jm\nWebsite: https://www.29er.o
+ rg/
+LOCATION:Lipno\, CZE
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mistrzostwa Świata Juniorów World Sailing - 29ER
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20251230T144819Z
+UID:20261211-29ER-TBA@pza.org.pl
+DESCRIPTION:Event: Mistrzostwa Świata Juniorów World Sailing\nClass: 29E
+ R\nLocation: TBA\, TBA\nCategory: Main Event\nAge Groups: J\nWebsite: www.
+ sailing.org\n\nCoordinates: 41.7989485\, 43.4463941\nMaps: https://maps.go
+ ogle.com/?q=41.7989485\,43.4463941
+GEO:41.7989485;43.4463941
+LOCATION:TBA\, TBA
+ORGANIZER:Polski Związek Żeglarski (PZŻ)
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
